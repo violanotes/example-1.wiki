@@ -1,6 +1,6 @@
 Navigate in Eclipse: Help->Install New Software...
 
-Paste into **Work with** [download.eclipse.org/windowbuilder/WB/integration/4.6/](download.eclipse.org/windowbuilder/WB/integration/4.6/)
+Paste into **Work with** [www.download.eclipse.org/windowbuilder/WB/integration/4.6/](www.download.eclipse.org/windowbuilder/WB/integration/4.6/)
 
 Press **Enter**, then check the box next to *WindowBuilder* in the frame below.
 
